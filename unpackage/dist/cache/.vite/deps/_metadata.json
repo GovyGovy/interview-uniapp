@@ -1,0 +1,15 @@
+{
+  "hash": "e04fcb54",
+  "configHash": "793dcbd4",
+  "lockfileHash": "4e61aecc",
+  "browserHash": "cecd2220",
+  "optimized": {
+    "echarts": {
+      "src": "../../../../../node_modules/echarts/index.js",
+      "file": "echarts.js",
+      "fileHash": "f6c49cc3",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}

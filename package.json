@@ -1,0 +1,21 @@
+{
+  "name": "uniapp-echart",
+  "version": "1.0.0",
+  "description": "Uniapp ECharts 增长趋势统计图",
+  "main": "main.js",
+  "scripts": {
+    "dev:h5": "uni build --watch --platform h5",
+    "dev:mp-weixin": "uni build --watch --platform mp-weixin",
+    "dev:app": "uni build --watch --platform app",
+    "dev:mp-alipay": "uni build --watch --platform mp-alipay",
+    "dev:mp-baidu": "uni build --watch --platform mp-baidu",
+    "build:h5": "uni build --platform h5",
+    "build:mp-weixin": "uni build --platform mp-weixin",
+    "build:app": "uni build --platform app",
+    "build:mp-alipay": "uni build --platform mp-alipay",
+    "build:mp-baidu": "uni build --platform mp-baidu"
+  },
+  "dependencies": {
+    "echarts": "^6.0.0"
+  }
+}
